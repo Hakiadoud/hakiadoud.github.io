@@ -28,7 +28,7 @@
   .big{font-family:"Noto Kufi Arabic",sans-serif;font-weight:800;font-size:clamp(1.6rem,4vw,2.3rem);color:var(--gold);direction:ltr;unicode-bidi:isolate}
   .cta{display:inline-flex;align-items:center;gap:10px;background:var(--gold);color:#3a2c00;font-weight:700;border-radius:14px;padding:13px 20px;text-decoration:none;box-shadow:0 8px 20px rgba(242,183,5,.35)}
   .cta small{display:block;font-weight:500;font-size:.78rem;opacity:.85}
-  .phone{justify-self:center;width:min(270px,100%);border-radius:30px;border:8px solid #0b1224;box-shadow:0 20px 40px rgba(0,0,0,.4);display:block}
+  .phone{justify-self:center;width:min(270px,100%);height:auto;border-radius:30px;border:8px solid #0b1224;box-shadow:0 20px 40px rgba(0,0,0,.4);display:block}
   section{margin:44px 0}
   h2{font-family:"Noto Kufi Arabic",sans-serif;font-size:1.45rem;margin:0 0 18px}
   .features{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}
@@ -36,7 +36,7 @@
   .f b{display:block;font-size:1.02rem;margin-bottom:4px}
   .f span{color:var(--muted);font-size:.92rem}
   .shots{display:flex;gap:16px;overflow-x:auto;padding-bottom:8px;scroll-snap-type:x mandatory}
-  .shots img{width:220px;flex:none;border-radius:22px;border:6px solid #0b1224;scroll-snap-align:start}
+  .shots img{width:220px;height:auto;flex:none;border-radius:22px;border:6px solid #0b1224;scroll-snap-align:start}
   .trust{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
   .t{display:flex;gap:10px;align-items:flex-start;background:#fff;border-radius:16px;padding:14px;border:1px solid var(--line)}
   .t i{font-style:normal;width:28px;height:28px;border-radius:50%;background:color-mix(in srgb,var(--good) 15%,transparent);color:var(--good);display:grid;place-items:center;flex:none;font-weight:700}
@@ -60,7 +60,7 @@
       <h1 data-t="h1">Erst rechnen, dann spielen</h1>
       <p class="tag" data-t="tag">ehrlich rechnen statt hoffen</p>
       <p data-t="lead">Deine Chance auf den Jackpot bei 6aus49:</p>
-      <div class="big">1 : 139.838.160</div>
+      <div class="big" data-t="odds">1 : 139.838.160</div>
       <p style="margin-top:10px" data-t="years">Mit zwei Ziehungen pro Woche bräuchtest du im Schnitt 1.344.598 Jahre für einen einzigen Treffer. Der Glücksrechner zeigt dir, was das wirklich bedeutet.</p>
       <a class="cta" href="#" aria-disabled="true" onclick="return false"><span><span data-t="cta">Bald bei Google Play</span><small data-t="ctasub">Einmalig 2,99 € · ohne Werbung · ohne Abo</small></span></a>
     </div>
@@ -112,7 +112,7 @@
   var T = {
     ar: { h1: "احسبها قبل أن تلعبها", tag: "احسبها بصدق بدل أن تأمل", lead: "فرصتك في الجائزة الكبرى في 6aus49:",
       years: "لو لعبت سحبين كل أسبوع، تحتاج في المتوسط 1,344,598 سنة لتصيبها مرة واحدة. Glücksrechner يريك ماذا يعني هذا فعلاً.",
-      cta: "قريباً على Google Play", ctasub: "2.99 € مرة واحدة · بلا إعلانات · بلا اشتراك", whatH: "ماذا يقدّم Glücksrechner",
+      odds: "1 : 139,838,160", cta: "قريباً على Google Play", ctasub: "2.99 € مرة واحدة · بلا إعلانات · بلا اشتراك", whatH: "ماذا يقدّم Glücksrechner",
       f1: "1,000 عالم موازٍ", f1d: "العب تذكرتك 10 أو 30 أو 70 سنة في 1,000 عالم، وانظر ماذا كان سيحدث في كل عالم.",
       f2: "دفتر تذاكري", f2d: "سجّل ما دفعته وما ربحته فعلاً، وشاهد حسابك الحقيقي لا ما تتذكره.",
       f3: "كم تساوي تذكرتك؟", f3d: "القيمة المتوقعة وفئات الجوائز والاحتمالات بشرح بسيط.",
@@ -125,7 +125,7 @@
       indep: "Glücksrechner خدمة مستقلة للمعلومات والترفيه، لا تقبل رهانات ولا علاقة لها بشركات اليانصيب. القمار للبالغين فقط (18+). مساعدة مجانية: 0800 1 37 27 00 · check-dein-spiel.de" },
     en: { h1: "Do the maths before you play", tag: "honest odds instead of hope", lead: "Your jackpot chance in 6aus49:",
       years: "Playing two draws a week, you'd need 1,344,598 years on average to hit it once. Glücksrechner shows you what that really means.",
-      cta: "Coming soon to Google Play", ctasub: "One-time €2.99 · no ads · no subscription", whatH: "What Glücksrechner does",
+      odds: "1 : 139,838,160", cta: "Coming soon to Google Play", ctasub: "One-time €2.99 · no ads · no subscription", whatH: "What Glücksrechner does",
       f1: "1,000 parallel worlds", f1d: "Play your ticket for 10, 30 or 70 years in 1,000 worlds and see what would have happened in each.",
       f2: "Ticket diary", f2d: "Log what you really paid and won – your real balance, not the one you remember.",
       f3: "What is your ticket worth?", f3d: "Expected value, prize classes and odds, clearly explained.",
